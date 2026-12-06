@@ -324,6 +324,11 @@ int main() {
                 ImGui::BulletText("Язык интерфейса: русский");
                 ImGui::BulletText("Папка модов: %s",PathText(modsDir).c_str());
                 ImGui::BulletText("Анимация заставки включена");
+                ImGui::Separator();
+                ImGui::Text("Создатели");
+                ImGui::BulletText("smerk3r");
+                ImGui::BulletText("vibecoder_");
+                ImGui::BulletText("ItzRealJudelow");
             }
             ImGui::SetCursorPosY(ImGui::GetWindowHeight()-38);
             ImGui::Separator(); ImGui::TextDisabled("%s",status.c_str());
