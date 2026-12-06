@@ -1,0 +1,8 @@
+# VibeScript mod example — VibeCraft 1.0
+# Syntax/runtime are under development.
+
+mod "welcome_message" {
+    on_game_start {
+        log("Welcome to VibeCraft 1.0!")
+    }
+}
